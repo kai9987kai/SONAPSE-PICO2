@@ -1,0 +1,10 @@
+name: smoke
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -std=c99 -O2 -Wall -Wextra -Werror runtime/c/*.c -o pico2
+      - run: python -c "print('0 '*55)" | ./pico2 models/pilot-7-64-aux1.pico2
+      - run: node -e "let x=Array(55).fill(0);console.log(JSON.stringify([x,x]))" | node tests/wasm.cjs models/pilot-7-64-aux1.pico2

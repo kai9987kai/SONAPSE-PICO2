@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "SONAPSE-PICO2-compact-confirmation",
+  "project_id": "SONAPSE-PICO2",
+  "programme": "cross_research",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO2",
+  "git_revision": "18cb84bcfa51644585576aceb9dc936eb8755f2f",
+  "protocol": "P2-025",
+  "architecture_identity": "GRU + fixed spatial evidence filter",
+  "baseline_identity": "frozen PICO1 GRU256 QAT",
+  "dataset_identity": "PICO resource collection",
+  "status": "completed",
+  "runtime_tier": "extended",
+  "training_steps": 0,
+  "evaluation_metrics": {
+    "paired_success_difference": 0.3625,
+    "p_exact": 3.60917488644731e-26
+  },
+  "statistical_results": {
+    "ci95": [
+      0.303125,
+      0.421875
+    ],
+    "unit": "layout conditional on fixed checkpoint",
+    "n": 320
+  },
+  "raw_artifact_refs": [
+    "evidence/compact-confirmation.json"
+  ],
+  "checkpoint_refs": [
+    "models/gru64-kd-qat-noise0.pico2"
+  ],
+  "integrity_hash": "452d3d13620230c799c2350b8c0acff4c82e9d389260afb04347f07a8f886008",
+  "evidence_quality": "controlled_experiment",
+  "known_limitations": [
+    "Clean performance is a descriptive secondary endpoint.",
+    "Training procedure superiority was not tested."
+  ]
+}

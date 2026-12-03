@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "SONAPSE-PICO2-confirmed-hybrid",
+  "project_id": "SONAPSE-PICO2",
+  "programme": "cross_research",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-PICO2",
+  "git_revision": "6dce68c8db9ae7d2d5a834d0f88937702b4a4d75",
+  "protocol": "P2-016",
+  "architecture_identity": "GRU + fixed spatial evidence filter",
+  "baseline_identity": "frozen PICO1 GRU256 QAT",
+  "dataset_identity": "PICO resource collection",
+  "status": "completed",
+  "runtime_tier": "extended",
+  "training_steps": 0,
+  "evaluation_metrics": {
+    "paired_success_difference": 0.43125,
+    "p_exact": 1.171623710819542e-32
+  },
+  "statistical_results": {
+    "ci95": [
+      0.371875,
+      0.490625
+    ],
+    "unit": "layout conditional on fixed checkpoint",
+    "n": 320
+  },
+  "raw_artifact_refs": [
+    "evidence/confirmed-hybrid.json"
+  ],
+  "checkpoint_refs": [
+    "baselines/frozen/exports/pico-1/model.pico"
+  ],
+  "integrity_hash": "22aa6ae008933632dd780bbba2d1acb945c0583340a0bbed48f4e3922ea93fbb",
+  "evidence_quality": "controlled_experiment",
+  "known_limitations": [
+    "Clean performance is a descriptive secondary endpoint.",
+    "Training procedure superiority was not tested."
+  ]
+}

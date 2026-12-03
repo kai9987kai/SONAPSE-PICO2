@@ -1,0 +1,114 @@
+[
+  {
+    "noise": 0,
+    "gated": false,
+    "n": 128,
+    "success": 101,
+    "detected": 0
+  },
+  {
+    "noise": 0,
+    "gated": true,
+    "n": 128,
+    "success": 101,
+    "detected": 0
+  },
+  {
+    "noise": 0.01,
+    "gated": false,
+    "n": 128,
+    "success": 73,
+    "detected": 0
+  },
+  {
+    "noise": 0.01,
+    "gated": true,
+    "n": 128,
+    "success": 89,
+    "detected": 128
+  },
+  {
+    "noise": 0.02,
+    "gated": false,
+    "n": 128,
+    "success": 43,
+    "detected": 0
+  },
+  {
+    "noise": 0.02,
+    "gated": true,
+    "n": 128,
+    "success": 80,
+    "detected": 128
+  },
+  {
+    "noise": 0.05,
+    "gated": false,
+    "n": 128,
+    "success": 12,
+    "detected": 0
+  },
+  {
+    "noise": 0.05,
+    "gated": true,
+    "n": 128,
+    "success": 73,
+    "detected": 128
+  },
+  {
+    "noise": 0.1,
+    "gated": false,
+    "n": 128,
+    "success": 6,
+    "detected": 0
+  },
+  {
+    "noise": 0.1,
+    "gated": true,
+    "n": 128,
+    "success": 50,
+    "detected": 128
+  },
+  {
+    "noise": 0.15,
+    "gated": false,
+    "n": 128,
+    "success": 0,
+    "detected": 0
+  },
+  {
+    "noise": 0.15,
+    "gated": true,
+    "n": 128,
+    "success": 19,
+    "detected": 128
+  },
+  {
+    "noise": 0.2,
+    "gated": false,
+    "n": 128,
+    "success": 2,
+    "detected": 0
+  },
+  {
+    "noise": 0.2,
+    "gated": true,
+    "n": 128,
+    "success": 14,
+    "detected": 128
+  },
+  {
+    "noise": 0.3,
+    "gated": false,
+    "n": 128,
+    "success": 0,
+    "detected": 0
+  },
+  {
+    "noise": 0.3,
+    "gated": true,
+    "n": 128,
+    "success": 2,
+    "detected": 128
+  }
+]

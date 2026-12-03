@@ -1,0 +1,9 @@
+# Preserve exact bytes of hashed research artifacts across platforms.
+evidence/** -text
+models/** -text
+runtime/** -text
+web/** -text
+reports/** -text
+dist/** -text
+evidence_export/** -text
+tools/confirm_compact.py -text

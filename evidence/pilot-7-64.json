@@ -1,0 +1,136 @@
+{
+  "tier": "pilot",
+  "seed": 7,
+  "width": 64,
+  "episodes": 256,
+  "epochs": 32,
+  "elapsed": 31.260890000001382,
+  "results": [
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0,
+      "n": 64,
+      "success": 0.09375,
+      "collected": 0.5
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.01,
+      "n": 64,
+      "success": 0.046875,
+      "collected": 0.509375
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.02,
+      "n": 64,
+      "success": 0.109375,
+      "collected": 0.5406249999999999
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.05,
+      "n": 64,
+      "success": 0.078125,
+      "collected": 0.5625
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.1,
+      "n": 64,
+      "success": 0.09375,
+      "collected": 0.578125
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.15,
+      "n": 64,
+      "success": 0.046875,
+      "collected": 0.540625
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.2,
+      "n": 64,
+      "success": 0.046875,
+      "collected": 0.5125
+    },
+    {
+      "model": "pilot-7-64-aux0",
+      "noise": 0.3,
+      "n": 64,
+      "success": 0.0,
+      "collected": 0.309375
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0,
+      "n": 64,
+      "success": 0.171875,
+      "collected": 0.49375
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.01,
+      "n": 64,
+      "success": 0.1875,
+      "collected": 0.571875
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.02,
+      "n": 64,
+      "success": 0.125,
+      "collected": 0.5874999999999999
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.05,
+      "n": 64,
+      "success": 0.109375,
+      "collected": 0.575
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.1,
+      "n": 64,
+      "success": 0.125,
+      "collected": 0.6375
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.15,
+      "n": 64,
+      "success": 0.0625,
+      "collected": 0.55
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.2,
+      "n": 64,
+      "success": 0.0625,
+      "collected": 0.515625
+    },
+    {
+      "model": "pilot-7-64-aux1",
+      "noise": 0.3,
+      "n": 64,
+      "success": 0.0,
+      "collected": 0.36562500000000003
+    },
+    {
+      "model": "PICO1",
+      "noise": 0,
+      "n": 64,
+      "success": 0.859375,
+      "collected": 0.9624999999999999
+    },
+    {
+      "model": "PICO1",
+      "noise": 0.05,
+      "n": 64,
+      "success": 0.125,
+      "collected": 0.5625
+    }
+  ]
+}

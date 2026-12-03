@@ -1,0 +1,136 @@
+{
+  "tier": "smoke",
+  "seed": 7,
+  "width": 64,
+  "episodes": 16,
+  "epochs": 2,
+  "elapsed": 4.183365999997477,
+  "results": [
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.05
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.01,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.037500000000000006
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.02,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.037500000000000006
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.05,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.075
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.1,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.08750000000000001
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.15,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.0625
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.2,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.08750000000000001
+    },
+    {
+      "model": "smoke-7-64-aux0",
+      "noise": 0.3,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.1
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.05
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.01,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.037500000000000006
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.02,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.037500000000000006
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.05,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.075
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.1,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.07500000000000001
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.15,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.08750000000000001
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.2,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.08750000000000001
+    },
+    {
+      "model": "smoke-7-64-aux1",
+      "noise": 0.3,
+      "n": 16,
+      "success": 0.0,
+      "collected": 0.07500000000000001
+    },
+    {
+      "model": "PICO1",
+      "noise": 0,
+      "n": 16,
+      "success": 0.8125,
+      "collected": 0.9625
+    },
+    {
+      "model": "PICO1",
+      "noise": 0.05,
+      "n": 16,
+      "success": 0.3125,
+      "collected": 0.625
+    }
+  ]
+}

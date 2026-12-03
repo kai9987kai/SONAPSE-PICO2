@@ -1,0 +1,152 @@
+[
+  {
+    "id": "P2-001",
+    "question": "Reproduce PICO1",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/pico1-replay.json"
+  },
+  {
+    "id": "P2-002",
+    "question": "Auxiliary occupancy supervision",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/pilot-7-64.json"
+  },
+  {
+    "id": "P2-003",
+    "question": "Visited-cell supervision",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-004",
+    "question": "Frontier prediction",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-005",
+    "question": "Predictive observation learning",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-006",
+    "question": "Sensor-noise augmentation",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/distillation.json"
+  },
+  {
+    "id": "P2-007",
+    "question": "Noise curriculum versus fixed augmentation",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-008",
+    "question": "Representation consistency",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-009",
+    "question": "Policy distillation",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/distillation.json"
+  },
+  {
+    "id": "P2-010",
+    "question": "INT4 quantisation-aware training",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/distillation.json"
+  },
+  {
+    "id": "P2-011",
+    "question": "Structured pruning",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-012",
+    "question": "Low-rank recurrence",
+    "status": "pending",
+    "receipt": null
+  },
+  {
+    "id": "P2-013",
+    "question": "Multi-timescale recurrent memory",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/delayed-cue.json"
+  },
+  {
+    "id": "P2-014",
+    "question": "Connectome delayed-cue comparison",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/delayed-cue.json"
+  },
+  {
+    "id": "P2-015",
+    "question": "Explicit spatial memory",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/hybrid.json"
+  },
+  {
+    "id": "P2-016",
+    "question": "Hybrid neural-algorithmic control",
+    "status": "locked fixed-controller comparison",
+    "receipt": "evidence/confirmed-hybrid.json"
+  },
+  {
+    "id": "P2-017",
+    "question": "Constrained replay",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/continual.json"
+  },
+  {
+    "id": "P2-018",
+    "question": "Continual environmental learning",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/continual.json"
+  },
+  {
+    "id": "P2-019",
+    "question": "C99 reference parity",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/parity.json"
+  },
+  {
+    "id": "P2-020",
+    "question": "WASM inference parity",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/parity.json"
+  },
+  {
+    "id": "P2-021",
+    "question": "Model-size Pareto frontier",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/pilot-7-128.json"
+  },
+  {
+    "id": "P2-022",
+    "question": "Unseen environment generalisation",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/structured.json"
+  },
+  {
+    "id": "P2-023",
+    "question": "Structured sensor-failure recovery",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/structured.json"
+  },
+  {
+    "id": "P2-024",
+    "question": "Long-horizon memory",
+    "status": "exploratory component evaluated",
+    "receipt": "evidence/delayed-cue.json"
+  },
+  {
+    "id": "P2-025",
+    "question": "Final integrated system confirmation",
+    "status": "locked fixed-controller comparison",
+    "receipt": "evidence/compact-confirmation.json"
+  }
+]

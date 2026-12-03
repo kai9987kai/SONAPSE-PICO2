@@ -1,0 +1,164 @@
+[
+  {
+    "kind": "GRU",
+    "h": 16,
+    "parameters": 3572,
+    "noise": 0,
+    "success": 0.109375,
+    "elapsed": 6.392805299998145,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 16,
+    "parameters": 3572,
+    "noise": 0.05,
+    "success": 0.140625,
+    "elapsed": 7.1169107999885455,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 32,
+    "parameters": 8676,
+    "noise": 0,
+    "success": 0.25,
+    "elapsed": 5.687094800014165,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 32,
+    "parameters": 8676,
+    "noise": 0.05,
+    "success": 0.203125,
+    "elapsed": 6.1616634000092745,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 64,
+    "parameters": 23492,
+    "noise": 0,
+    "success": 0.234375,
+    "elapsed": 5.566565399989486,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 64,
+    "parameters": 23492,
+    "noise": 0.05,
+    "success": 0.21875,
+    "elapsed": 6.061677799996687,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 128,
+    "parameters": 71556,
+    "noise": 0,
+    "success": 0.296875,
+    "elapsed": 9.897849300003145,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 128,
+    "parameters": 71556,
+    "noise": 0.05,
+    "success": 0.171875,
+    "elapsed": 10.594960000002175,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 256,
+    "parameters": 241412,
+    "noise": 0,
+    "success": 0.390625,
+    "elapsed": 15.09478919999674,
+    "n": 64
+  },
+  {
+    "kind": "GRU",
+    "h": 256,
+    "parameters": 241412,
+    "noise": 0.05,
+    "success": 0.3125,
+    "elapsed": 15.53049989999272,
+    "n": 64
+  },
+  {
+    "kind": "LSTM",
+    "h": 64,
+    "parameters": 31236,
+    "noise": 0,
+    "success": 0.25,
+    "elapsed": 3.1415803999989294,
+    "n": 64
+  },
+  {
+    "kind": "LSTM",
+    "h": 64,
+    "parameters": 31236,
+    "noise": 0.05,
+    "success": 0.234375,
+    "elapsed": 3.5042614999983925,
+    "n": 64
+  },
+  {
+    "kind": "RNN",
+    "h": 64,
+    "parameters": 8004,
+    "noise": 0,
+    "success": 0.3125,
+    "elapsed": 2.0911109000007855,
+    "n": 64
+  },
+  {
+    "kind": "RNN",
+    "h": 64,
+    "parameters": 8004,
+    "noise": 0.05,
+    "success": 0.125,
+    "elapsed": 2.643057299996144,
+    "n": 64
+  },
+  {
+    "kind": "MLP",
+    "h": 64,
+    "parameters": 3844,
+    "noise": 0,
+    "success": 0.203125,
+    "elapsed": 0.8671466999949189,
+    "n": 64
+  },
+  {
+    "kind": "MLP",
+    "h": 64,
+    "parameters": 3844,
+    "noise": 0.05,
+    "success": 0.0625,
+    "elapsed": 1.2533284999954049,
+    "n": 64
+  },
+  {
+    "kind": "MLP",
+    "h": 391,
+    "parameters": 23464,
+    "noise": 0,
+    "success": 0.40625,
+    "elapsed": 1.7712345000036294,
+    "n": 64
+  },
+  {
+    "kind": "MLP",
+    "h": 391,
+    "parameters": 23464,
+    "noise": 0.05,
+    "success": 0.078125,
+    "elapsed": 2.1151297000033082,
+    "n": 64
+  }
+]

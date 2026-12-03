@@ -1,0 +1,322 @@
+[
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0,
+    "correct": 2222,
+    "n": 2373,
+    "action_accuracy": 0.9363674673409187
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0,
+    "correct": 2164,
+    "n": 2373,
+    "action_accuracy": 0.9119258322798146
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0,
+    "correct": 2164,
+    "n": 2373,
+    "action_accuracy": 0.9119258322798146
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0,
+    "correct": 1914,
+    "n": 2373,
+    "action_accuracy": 0.8065739570164349
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0,
+    "correct": 1880,
+    "n": 2373,
+    "action_accuracy": 0.7922461019806153
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.01,
+    "correct": 1932,
+    "n": 2373,
+    "action_accuracy": 0.8141592920353983
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.01,
+    "correct": 1924,
+    "n": 2373,
+    "action_accuracy": 0.81078803202697
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.01,
+    "correct": 2026,
+    "n": 2373,
+    "action_accuracy": 0.853771597134429
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.01,
+    "correct": 1876,
+    "n": 2373,
+    "action_accuracy": 0.7905604719764012
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.01,
+    "correct": 1850,
+    "n": 2373,
+    "action_accuracy": 0.7796038769490097
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.02,
+    "correct": 1748,
+    "n": 2373,
+    "action_accuracy": 0.7366203118415507
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.02,
+    "correct": 1779,
+    "n": 2373,
+    "action_accuracy": 0.7496839443742098
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.02,
+    "correct": 1987,
+    "n": 2373,
+    "action_accuracy": 0.8373367045933418
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.02,
+    "correct": 1853,
+    "n": 2373,
+    "action_accuracy": 0.7808680994521703
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.02,
+    "correct": 1822,
+    "n": 2373,
+    "action_accuracy": 0.7678044669195112
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.05,
+    "correct": 1342,
+    "n": 2373,
+    "action_accuracy": 0.5655288664138222
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.05,
+    "correct": 1430,
+    "n": 2373,
+    "action_accuracy": 0.6026127265065319
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.05,
+    "correct": 1885,
+    "n": 2373,
+    "action_accuracy": 0.7943531394858828
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.05,
+    "correct": 1752,
+    "n": 2373,
+    "action_accuracy": 0.7383059418457648
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.05,
+    "correct": 1743,
+    "n": 2373,
+    "action_accuracy": 0.7345132743362832
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.1,
+    "correct": 1072,
+    "n": 2373,
+    "action_accuracy": 0.4517488411293721
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.1,
+    "correct": 1141,
+    "n": 2373,
+    "action_accuracy": 0.4808259587020649
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.1,
+    "correct": 1681,
+    "n": 2373,
+    "action_accuracy": 0.7083860092709651
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.1,
+    "correct": 1619,
+    "n": 2373,
+    "action_accuracy": 0.6822587442056468
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.1,
+    "correct": 1601,
+    "n": 2373,
+    "action_accuracy": 0.6746734091866835
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.15,
+    "correct": 958,
+    "n": 2373,
+    "action_accuracy": 0.40370838600927095
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.15,
+    "correct": 992,
+    "n": 2373,
+    "action_accuracy": 0.41803624104509063
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.15,
+    "correct": 1524,
+    "n": 2373,
+    "action_accuracy": 0.6422250316055625
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.15,
+    "correct": 1466,
+    "n": 2373,
+    "action_accuracy": 0.6177833965444585
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.15,
+    "correct": 1461,
+    "n": 2373,
+    "action_accuracy": 0.6156763590391909
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.2,
+    "correct": 936,
+    "n": 2373,
+    "action_accuracy": 0.3944374209860936
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.2,
+    "correct": 954,
+    "n": 2373,
+    "action_accuracy": 0.4020227560050569
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.2,
+    "correct": 1329,
+    "n": 2373,
+    "action_accuracy": 0.5600505689001264
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.2,
+    "correct": 1366,
+    "n": 2373,
+    "action_accuracy": 0.5756426464391066
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.2,
+    "correct": 1354,
+    "n": 2373,
+    "action_accuracy": 0.5705857564264644
+  },
+  {
+    "name": "PICO1",
+    "bytes": 132270,
+    "noise": 0.3,
+    "correct": 808,
+    "n": 2373,
+    "action_accuracy": 0.34049726085124316
+  },
+  {
+    "name": "compact",
+    "bytes": 14670,
+    "noise": 0.3,
+    "correct": 814,
+    "n": 2373,
+    "action_accuracy": 0.34302570585756426
+  },
+  {
+    "name": "compact-gated",
+    "bytes": 14670,
+    "noise": 0.3,
+    "correct": 1017,
+    "n": 2373,
+    "action_accuracy": 0.42857142857142855
+  },
+  {
+    "name": "clipped64",
+    "bytes": 4494,
+    "noise": 0.3,
+    "correct": 1151,
+    "n": 2373,
+    "action_accuracy": 0.48504003371260007
+  },
+  {
+    "name": "clipped128",
+    "bytes": 13038,
+    "noise": 0.3,
+    "correct": 1165,
+    "n": 2373,
+    "action_accuracy": 0.49093973872734936
+  }
+]
