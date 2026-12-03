@@ -1,0 +1,18 @@
+{
+  "candidate": "models/gru64-kd-qat-noise0.pico2",
+  "n": 320,
+  "seed_start": 2900000,
+  "hypothesis": "The frozen compact distilled GRU with gated spatial evidence exceeds frozen PICO1 in full resource-collection success at 5% independent sensor flips.",
+  "primary": "paired exact McNemar two-sided alpha .05; positive effect required; paired percentile CI 20000 draws seed 991",
+  "secondary": "Descriptive clean success and unfiltered compact policy; no secondary superiority claims.",
+  "power": "320 paired layouts, carried forward from 273-layout pilot calculation for a 10-point change at paired SD .5901. Variance came from the related fixed-GRU filtering contrast; actual power may differ.",
+  "selection": "Clean-trained seed 7, width 64, selected using validation completion; clean-aware gate designed following earlier always-filter confirmation. Fresh locked seed range.",
+  "sha256": {
+    "models/gru64-kd-qat-noise0.pico2": "fd8e2d1fd51acd57163b93caa17dd68330d87472ce8cb7d40902ed93e889cba3",
+    "tools/confirm_compact.py": "e44c5b0960866ff7bae3a4800fc5781cec6603979947710c616f38bc5211842f",
+    "runtime/c/pico2.dll": "aed19a90d45944e66177b46b6e8f116a66ae9702c9e2d8689af46084fda8a52a",
+    "baselines/frozen/exports/pico-1/model.pico": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+    "baselines/frozen/src/sonapse_pico/env.py": "0b7d44dcb2c77ff7fb71697cbb3dad820cf9b2f38841e11f0da530e7bdd797c2",
+    "baselines/frozen/src/sonapse_pico/runtime.py": "9bfeec6800c394a246092f65c7bedfaaeb5416fae30f64bcc0095f0c3f453fd9"
+  }
+}
